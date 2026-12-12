@@ -1,0 +1,19 @@
+{
+  "name": "fan-log",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "凡的笔记 — 个人博客（VitePress）",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-mathjax3": "^4.3.2",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

@@ -4,8 +4,12 @@
 .env.*
 *.pem
 
-# 本地临时输出
+# VitePress 依赖与构建缓存
 /node_modules/
+/docs/.vitepress/dist/
+/docs/.vitepress/cache/
+
+# 本地临时输出
 /work/
 /outputs/
 *.tmp
