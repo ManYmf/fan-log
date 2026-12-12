@@ -138,6 +138,10 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
 
+  sitemap: {
+    hostname: 'https://manymf.github.io/fan-log/'
+  },
+
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/fan-log/fan-avatar-rounded.svg' }],
     ['meta', { name: 'theme-color', content: '#2586C8' }]
