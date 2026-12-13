@@ -1,7 +1,7 @@
 /* ==========================================================================
-   凡的笔记 — Custom GitBook-Gradient Inspired Theme for VitePress
+   凡的笔记 — Spatial 3D, Motion & GitBook-Gradient Theme for VitePress
    Light seed: #2586C8 (sky gradient #E8F4FF -> #FFFFFF)
-   Dark seed:  #3677A8 (slate-cyan gradient #243039 -> #1A1C1E)
+   Dark seed:  #3677A8 (slate-cyan gradient #243039 -> #181A1C)
    ========================================================================== */
 
 :root {
@@ -14,44 +14,62 @@
     'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
   --vp-font-family-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
 
-  --fan-bg-gradient: radial-gradient(1200px 680px at 92% 0%, #e4f3ff 0%, rgba(232, 244, 255, 0.52) 45%, rgba(255, 255, 255, 0) 78%),
-    linear-gradient(215deg, #ebf6ff 0%, #f8fbff 42%, #ffffff 100%);
-  --fan-card-bg: rgba(255, 255, 255, 0.74);
-  --fan-card-hover-bg: rgba(255, 255, 255, 0.94);
-  --fan-card-border: rgba(37, 134, 200, 0.16);
-  --fan-card-hover-border: rgba(37, 134, 200, 0.42);
-  --fan-card-shadow: 0 4px 20px -4px rgba(24, 72, 112, 0.07);
-  --fan-nav-glass: rgba(244, 250, 255, 0.78);
-  --fan-sidebar-glass: rgba(240, 248, 255, 0.58);
+  --fan-bg-gradient: radial-gradient(
+      1200px 680px at 92% 0%,
+      #dff0ff 0%,
+      rgba(228, 243, 255, 0.56) 45%,
+      rgba(255, 255, 255, 0) 78%
+    ),
+    linear-gradient(215deg, #e9f5ff 0%, #f7fbff 44%, #ffffff 100%);
+  --fan-card-bg: rgba(255, 255, 255, 0.72);
+  --fan-card-hover-bg: rgba(255, 255, 255, 0.92);
+  --fan-card-border: rgba(37, 134, 200, 0.17);
+  --fan-card-hover-border: rgba(37, 134, 200, 0.45);
+  --fan-card-shadow: 0 8px 28px -8px rgba(20, 68, 110, 0.09);
+  --fan-card-hover-shadow: 0 18px 40px -10px rgba(20, 68, 110, 0.16);
+  --fan-spotlight: rgba(37, 134, 200, 0.11);
+  --fan-nav-glass: rgba(244, 250, 255, 0.76);
+  --fan-sidebar-glass: rgba(240, 248, 255, 0.56);
+  --fan-stage-bg: linear-gradient(155deg, rgba(235, 246, 255, 0.88), rgba(255, 255, 255, 0.94));
+  --fan-grid-line: rgba(37, 134, 200, 0.065);
 
   --vp-c-bg: transparent;
   --vp-c-bg-alt: rgba(236, 246, 255, 0.6);
-  --vp-c-bg-elv: rgba(255, 255, 255, 0.92);
-  --vp-c-bg-soft: rgba(37, 134, 200, 0.06);
+  --vp-c-bg-elv: rgba(255, 255, 255, 0.94);
+  --vp-c-bg-soft: rgba(37, 134, 200, 0.065);
   --vp-sidebar-bg-color: var(--fan-sidebar-glass);
   --vp-nav-bg-color: var(--fan-nav-glass);
 }
 
 .dark {
-  --vp-c-brand-1: #53ace8;
+  --vp-c-brand-1: #56b0ec;
   --vp-c-brand-2: #368bc4;
   --vp-c-brand-3: #2a75a8;
-  --vp-c-brand-soft: rgba(83, 172, 232, 0.15);
+  --vp-c-brand-soft: rgba(86, 176, 236, 0.15);
 
-  --fan-bg-gradient: radial-gradient(1150px 660px at 90% 0%, rgba(54, 119, 168, 0.28) 0%, rgba(41, 49, 55, 0.35) 52%, rgba(26, 28, 30, 0) 80%),
-    linear-gradient(215deg, #263139 0%, #1e2328 48%, #181a1c 100%);
-  --fan-card-bg: rgba(32, 39, 46, 0.68);
-  --fan-card-hover-bg: rgba(39, 49, 58, 0.88);
-  --fan-card-border: rgba(116, 178, 224, 0.15);
-  --fan-card-hover-border: rgba(116, 178, 224, 0.42);
-  --fan-card-shadow: 0 8px 26px -6px rgba(0, 0, 0, 0.35);
-  --fan-nav-glass: rgba(27, 33, 38, 0.78);
-  --fan-sidebar-glass: rgba(24, 29, 34, 0.56);
+  --fan-bg-gradient: radial-gradient(
+      1150px 660px at 90% 0%,
+      rgba(54, 119, 168, 0.3) 0%,
+      rgba(41, 49, 55, 0.36) 52%,
+      rgba(24, 26, 28, 0) 80%
+    ),
+    linear-gradient(215deg, #253038 0%, #1d2227 48%, #16181a 100%);
+  --fan-card-bg: rgba(30, 37, 44, 0.66);
+  --fan-card-hover-bg: rgba(37, 47, 56, 0.86);
+  --fan-card-border: rgba(120, 184, 232, 0.16);
+  --fan-card-hover-border: rgba(120, 184, 232, 0.46);
+  --fan-card-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.42);
+  --fan-card-hover-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.58);
+  --fan-spotlight: rgba(86, 176, 236, 0.14);
+  --fan-nav-glass: rgba(25, 31, 36, 0.76);
+  --fan-sidebar-glass: rgba(22, 27, 32, 0.54);
+  --fan-stage-bg: linear-gradient(155deg, rgba(22, 30, 38, 0.9), rgba(16, 20, 25, 0.95));
+  --fan-grid-line: rgba(120, 184, 232, 0.055);
 
   --vp-c-bg: transparent;
   --vp-c-bg-alt: rgba(28, 34, 40, 0.65);
   --vp-c-bg-elv: rgba(31, 38, 45, 0.95);
-  --vp-c-bg-soft: rgba(83, 172, 232, 0.08);
+  --vp-c-bg-soft: rgba(86, 176, 236, 0.08);
   --vp-sidebar-bg-color: var(--fan-sidebar-glass);
   --vp-nav-bg-color: var(--fan-nav-glass);
 }
@@ -60,7 +78,7 @@ html,
 body {
   min-height: 100%;
   background: var(--fan-bg-gradient) fixed;
-  background-color: #f8fbff;
+  background-color: #f7fbff;
 }
 
 .dark html,
@@ -68,15 +86,167 @@ body {
 html.dark,
 html.dark body {
   background: var(--fan-bg-gradient) fixed;
-  background-color: #191c1f;
+  background-color: #171a1d;
 }
 
-/* Frosted glass Navbar & Sidebar */
+/* ==========================================================================
+   Ambient Spatial Aurora & Subtle Depth Grid Backdrop
+   ========================================================================== */
+.fan-ambient-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.fan-spatial-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(var(--fan-grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 80% 65% at 65% 22%, #000 25%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 65% at 65% 22%, #000 25%, transparent 82%);
+}
+
+.fan-aurora-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(78px);
+  will-change: transform;
+  animation: fanAuroraFloat 18s ease-in-out infinite alternate;
+}
+
+.orb-primary {
+  top: -120px;
+  right: -80px;
+  width: 460px;
+  height: 460px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.16), rgba(37, 134, 200, 0.04) 68%, transparent);
+}
+
+.orb-secondary {
+  bottom: -150px;
+  left: 12%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.1), rgba(52, 211, 153, 0.04) 68%, transparent);
+  animation-duration: 23s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes fanAuroraFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-34px, 28px, 0) scale(1.08);
+  }
+}
+
+.Layout {
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Top Reading Laser Progress Beam & Floating Scroll Capsule
+   ========================================================================== */
+.fan-reading-beam-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 120;
+  pointer-events: none;
+  background: transparent;
+}
+
+.fan-reading-beam-bar {
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #2586c8 0%, #38bdf8 50%, #a78bfa 100%);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.65);
+  transition: transform 0.08s linear;
+}
+
+.fan-scroll-capsule {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.6rem;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.72rem 0.32rem 0.36rem;
+  border-radius: 999px;
+  border: 1px solid var(--fan-card-border);
+  background: var(--vp-c-bg-elv);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--fan-card-shadow);
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fan-scroll-capsule:hover {
+  transform: translateY(-3px);
+  border-color: var(--fan-card-hover-border);
+  box-shadow: var(--fan-card-hover-shadow);
+}
+
+.fan-ring-svg {
+  transform: rotate(-90deg);
+  width: 28px;
+  height: 28px;
+}
+
+.fan-ring-bg {
+  stroke: var(--fan-card-border);
+}
+
+.fan-ring-fg {
+  stroke: var(--vp-c-brand-1);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+.fan-scroll-pct {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.75rem;
+  color: var(--vp-c-text-2);
+  min-width: 2.1rem;
+}
+
+.fan-scroll-arrow {
+  font-size: 0.85rem;
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
+}
+
+.fan-float-up-enter-active,
+.fan-float-up-leave-active {
+  transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fan-float-up-enter-from,
+.fan-float-up-leave-to {
+  opacity: 0;
+  transform: translateY(12px) scale(0.94);
+}
+
+/* ==========================================================================
+   Frosted Glass Navbar & Sidebar
+   ========================================================================== */
 .VPNavBar,
 .VPNavBar.has-sidebar .content-body {
   background-color: var(--fan-nav-glass) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
 }
 
 .VPNavBar .divider-line {
@@ -85,8 +255,8 @@ html.dark body {
 
 .VPSidebar {
   background-color: var(--fan-sidebar-glass) !important;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px) saturate(135%);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
   border-right: 1px solid var(--fan-card-border);
 }
 
@@ -100,9 +270,649 @@ html.dark body {
   width: 30px;
   height: 30px;
   border-radius: 8px;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Long-form Chinese Typography & Rhythm */
+.VPNavBarTitle:hover .logo {
+  transform: rotate(-6deg) scale(1.08);
+}
+
+/* ==========================================================================
+   Spatial Route Entrance & Scroll-Reveal Choreography
+   ========================================================================== */
+.fan-page-enter {
+  animation: fanPageEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fanPageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fan-reveal-init {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0) scale(0.99);
+}
+
+.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition: opacity 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   3D Parallax Twilight Cover Diorama (HeroCover3D.vue)
+   ========================================================================== */
+.fan-hero-diorama {
+  margin: 1.15rem 0 1.55rem;
+  perspective: 1100px;
+}
+
+.fan-diorama-card {
+  position: relative;
+  border-radius: 18px;
+  border: 1px solid var(--fan-card-border);
+  box-shadow: var(--fan-card-shadow);
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease, border-color 0.35s ease;
+  will-change: transform;
+}
+
+.fan-hero-diorama.is-hovering .fan-diorama-card {
+  transition: transform 0.1s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: var(--fan-card-hover-shadow);
+  border-color: var(--fan-card-hover-border);
+}
+
+.fan-diorama-img-clip {
+  position: relative;
+  overflow: hidden;
+  border-radius: 17px;
+  height: 270px;
+}
+
+@media (max-width: 640px) {
+  .fan-diorama-img-clip {
+    height: 205px;
+  }
+}
+
+.fan-diorama-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  cursor: default !important;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.fan-hero-diorama.is-hovering .fan-diorama-img {
+  transition: transform 0.12s ease-out !important;
+}
+
+.fan-diorama-glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.fan-hero-diorama.is-hovering .fan-diorama-glare {
+  opacity: 1;
+}
+
+.fan-diorama-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 16, 24, 0.04) 35%,
+    rgba(10, 16, 24, 0.68) 100%
+  );
+}
+
+.fan-diorama-badge {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.1rem;
+  right: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 34, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transform: translateZ(26px);
+  pointer-events: none;
+}
+
+.fan-diorama-motto {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f0f9ff;
+  letter-spacing: 0.02em;
+}
+
+.fan-diorama-sub {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.75rem;
+  color: rgba(186, 230, 253, 0.88);
+}
+
+/* ==========================================================================
+   Interactive WebGL 3D Gaussian Point-Cloud Stage (SpatialStage3D.vue)
+   ========================================================================== */
+.fan-spatial-stage {
+  position: relative;
+  margin: 1.2rem 0 1.8rem;
+  border-radius: 18px;
+  border: 1px solid var(--fan-card-border);
+  background: var(--fan-stage-bg);
+  box-shadow: var(--fan-card-shadow);
+  overflow: hidden;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.fan-spatial-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to right, var(--fan-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--fan-grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(circle at 50% 50%, #000 35%, transparent 92%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 35%, transparent 92%);
+}
+
+.fan-stage-topbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.78rem 1.05rem 0.35rem;
+}
+
+.fan-stage-telemetry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+}
+
+.fan-stage-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 8px #38bdf8;
+  animation: fanPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes fanPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.fan-stage-tag {
+  font-family: var(--vp-font-family-mono);
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+}
+
+.fan-stage-stat {
+  color: var(--vp-c-text-3);
+  font-size: 0.75rem;
+}
+
+.fan-stage-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.fan-stage-ctrl-btn {
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  border: 1px solid var(--fan-card-border);
+  background: var(--fan-card-bg);
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.fan-stage-ctrl-btn:hover {
+  border-color: var(--fan-card-hover-border);
+  color: var(--vp-c-text-1);
+}
+
+.fan-stage-ctrl-btn.active {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+}
+
+.fan-stage-canvas {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 330px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.fan-spatial-stage.variant-research .fan-stage-canvas {
+  height: 295px;
+}
+
+@media (max-width: 640px) {
+  .fan-stage-canvas {
+    height: 255px;
+  }
+}
+
+.fan-stage-canvas:active {
+  cursor: grabbing;
+}
+
+.fan-stage-bottombar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.5rem 1.05rem 0.85rem;
+  border-top: 1px solid var(--fan-card-border);
+  background: rgba(128, 160, 190, 0.04);
+}
+
+.fan-stage-caption {
+  font-size: 0.82rem;
+  color: var(--vp-c-text-2);
+}
+
+.fan-stage-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.fan-stage-mode-pill {
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid var(--fan-card-border);
+  background: var(--fan-card-bg);
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fan-stage-mode-pill:hover {
+  border-color: var(--fan-card-hover-border);
+  color: var(--vp-c-text-1);
+  transform: translateY(-1px);
+}
+
+.fan-stage-mode-pill.active {
+  background: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 14px -2px rgba(56, 189, 248, 0.4);
+}
+
+.dark .fan-stage-mode-pill.active {
+  color: #0b141c;
+}
+
+/* ==========================================================================
+   3D Bento Profile Grid + CSS-3D Wireframe Cube & Symphony Equalizer
+   ========================================================================== */
+.fan-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+  margin: 1.15rem 0 1.65rem;
+}
+
+@media (max-width: 680px) {
+  .fan-bento-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fan-bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  padding: 1.15rem 1.3rem;
+  border-radius: 16px;
+  border: 1px solid var(--fan-card-border);
+  background: var(--fan-card-bg);
+  box-shadow: var(--fan-card-shadow);
+  text-decoration: none !important;
+  color: inherit !important;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.fan-bento-music {
+  cursor: default;
+}
+
+.fan-bento-head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.fan-bento-chip {
+  display: inline-block;
+  padding: 0.14rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.chip-blue {
+  background: rgba(37, 134, 200, 0.14);
+  color: #18669c;
+}
+.dark .chip-blue {
+  background: rgba(86, 176, 236, 0.18);
+  color: #7cc8fa;
+}
+
+.chip-green {
+  background: rgba(22, 163, 106, 0.14);
+  color: #13794e;
+}
+.dark .chip-green {
+  background: rgba(52, 211, 153, 0.18);
+  color: #6ee7b7;
+}
+
+.chip-orange {
+  background: rgba(234, 128, 24, 0.15);
+  color: #b45309;
+}
+.dark .chip-orange {
+  background: rgba(251, 146, 60, 0.18);
+  color: #fdba74;
+}
+
+.chip-purple {
+  background: rgba(139, 92, 246, 0.14);
+  color: #6d3cc9;
+}
+.dark .chip-purple {
+  background: rgba(167, 139, 250, 0.2);
+  color: #c4b5fd;
+}
+
+.fan-bento-body {
+  position: relative;
+  z-index: 1;
+}
+
+.fan-bento-body h4 {
+  margin: 0 0 0.35rem !important;
+  font-size: 1.08rem !important;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.fan-wechat-id {
+  font-family: var(--vp-font-family-mono);
+  letter-spacing: 0.02em;
+}
+
+.fan-bento-body p {
+  margin: 0 !important;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: var(--vp-c-text-2);
+}
+
+.fan-bento-metric {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.76rem;
+  color: var(--vp-c-text-3);
+}
+
+.fan-copy-pill {
+  padding: 0.14rem 0.58rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  border: 1px solid var(--fan-card-border);
+  color: var(--vp-c-text-2);
+  transition: all 0.18s ease;
+}
+
+.fan-copy-pill.copied {
+  background: rgba(22, 163, 106, 0.18);
+  border-color: rgba(52, 211, 153, 0.5);
+  color: #16a34a;
+  font-weight: 600;
+}
+.dark .fan-copy-pill.copied {
+  color: #6ee7b7;
+}
+
+/* CSS-3D Rotating Wireframe Cube */
+.fan-mini-cube-wrap {
+  width: 26px;
+  height: 26px;
+  perspective: 120px;
+}
+
+.fan-mini-cube {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  margin: 4px;
+  transform-style: preserve-3d;
+  animation: fanCubeSpin 10s linear infinite;
+}
+
+.fan-bento-research:hover .fan-mini-cube {
+  animation-duration: 3.2s;
+}
+
+.fan-mini-cube .face {
+  position: absolute;
+  inset: 0;
+  border: 1.3px solid var(--vp-c-brand-1);
+  background: rgba(56, 189, 248, 0.08);
+  border-radius: 2px;
+}
+
+.fan-mini-cube .f-front {
+  transform: translateZ(9px);
+}
+.fan-mini-cube .f-back {
+  transform: rotateY(180deg) translateZ(9px);
+}
+.fan-mini-cube .f-left {
+  transform: rotateY(-90deg) translateZ(9px);
+}
+.fan-mini-cube .f-right {
+  transform: rotateY(90deg) translateZ(9px);
+}
+.fan-mini-cube .f-top {
+  transform: rotateX(90deg) translateZ(9px);
+}
+.fan-mini-cube .f-bottom {
+  transform: rotateX(-90deg) translateZ(9px);
+}
+
+@keyframes fanCubeSpin {
+  0% {
+    transform: rotateX(-22deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(-22deg) rotateY(360deg);
+  }
+}
+
+/* Animated Symphony Harmonic Bars */
+.fan-eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 18px;
+}
+
+.eq-bar {
+  width: 3px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #34d399, #2586c8);
+  animation: fanEqWave 1.6s ease-in-out infinite;
+}
+
+.eq-bar.b1 {
+  height: 7px;
+  animation-delay: 0s;
+}
+.eq-bar.b2 {
+  height: 14px;
+  animation-delay: 0.22s;
+}
+.eq-bar.b3 {
+  height: 18px;
+  animation-delay: 0.4s;
+}
+.eq-bar.b4 {
+  height: 11px;
+  animation-delay: 0.15s;
+}
+.eq-bar.b5 {
+  height: 8px;
+  animation-delay: 0.34s;
+}
+
+.fan-bento-music:hover .eq-bar {
+  animation-duration: 0.75s;
+}
+
+@keyframes fanEqWave {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* ==========================================================================
+   Global 3D Perspective Tilt + Radial Cursor Spotlight on All Interactive Cards
+   ========================================================================== */
+.fan-post-card,
+.research-card,
+.fan-bento-card,
+.fan-col,
+.fan-music-card {
+  position: relative;
+  overflow: hidden;
+  transform: perspective(960px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg))
+    translate3d(0, 0, 0);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+  will-change: transform;
+}
+
+.fan-post-card.is-tilting,
+.research-card.is-tilting,
+.fan-bento-card.is-tilting,
+.fan-col.is-tilting,
+.fan-music-card.is-tilting {
+  transition: transform 0.09s ease-out,
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.fan-post-card::before,
+.research-card::before,
+.fan-bento-card::before,
+.fan-col::before,
+.fan-music-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: var(--spot-opacity, 0);
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    var(--fan-spotlight),
+    transparent 72%
+  );
+  transition: opacity 0.28s ease;
+}
+
+.fan-post-card > *,
+.research-card > *,
+.fan-bento-card > *,
+.fan-col > *,
+.fan-music-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.fan-post-card:hover,
+.research-card-link:hover,
+.fan-bento-card:hover {
+  border-color: var(--fan-card-hover-border);
+  background: var(--fan-card-hover-bg);
+  box-shadow: var(--fan-card-hover-shadow);
+}
+
+/* ==========================================================================
+   Long-form Chinese Typography, Colored <mark>, & Media Frames
+   ========================================================================== */
 .vp-doc {
   line-height: 1.82;
   letter-spacing: 0.01em;
@@ -110,6 +920,14 @@ html.dark body {
 
 .vp-doc p {
   margin: 1.05em 0;
+}
+
+.vp-doc p[align='center'] {
+  text-align: center;
+}
+
+.vp-doc p[align='right'] {
+  text-align: right;
 }
 
 .vp-doc h1 {
@@ -126,20 +944,22 @@ html.dark body {
 .vp-doc blockquote {
   border-left: 3px solid var(--vp-c-brand-1);
   background: var(--vp-c-bg-soft);
-  padding: 0.75rem 1.15rem;
-  border-radius: 0 10px 10px 0;
+  padding: 0.85rem 1.2rem;
+  border-radius: 0 12px 12px 0;
   color: var(--vp-c-text-1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 
-.vp-doc img {
-  border-radius: 12px;
+.vp-doc img:not(.no-zoom) {
+  border-radius: 14px;
   box-shadow: var(--fan-card-shadow);
   cursor: zoom-in;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
 }
 
-.vp-doc img:hover {
-  box-shadow: 0 10px 28px -6px rgba(24, 72, 112, 0.18);
+.vp-doc img:not(.no-zoom):hover {
+  transform: translateY(-2px) scale(1.008);
+  box-shadow: var(--fan-card-hover-shadow);
 }
 
 /* Styled GitBook <mark style="color:..."> Highlights */
@@ -202,27 +1022,7 @@ html.dark body {
   color: #fda4af !important;
 }
 
-.vp-doc p[align='center'] {
-  text-align: center;
-}
-
-.vp-doc p[align='right'] {
-  text-align: right;
-}
-
-/* Homepage Hero Cover & Quick Navigation Pills */
-.hero-cover-wrap {
-  margin: 1.1rem 0 1.4rem;
-}
-
-.hero-cover-img {
-  width: 100%;
-  max-height: 280px;
-  object-fit: cover;
-  border-radius: 14px;
-  border: 1px solid var(--fan-card-border);
-}
-
+/* Quick Navigation Pills */
 .quick-nav-pills {
   display: flex;
   flex-wrap: wrap;
@@ -233,7 +1033,7 @@ html.dark body {
 .nav-pill {
   display: inline-flex;
   align-items: center;
-  padding: 0.45rem 1rem;
+  padding: 0.46rem 1.05rem;
   border-radius: 999px;
   font-size: 0.92rem;
   font-weight: 500;
@@ -241,29 +1041,31 @@ html.dark body {
   border: 1px solid var(--fan-card-border);
   background: var(--fan-card-bg);
   color: var(--vp-c-text-1) !important;
-  transition: all 0.18s ease;
+  box-shadow: var(--fan-card-shadow);
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .nav-pill:hover {
   border-color: var(--fan-card-hover-border);
   background: var(--fan-card-hover-bg);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
 .nav-pill.primary {
-  background: var(--vp-c-brand-1);
-  border-color: var(--vp-c-brand-1);
+  background: linear-gradient(135deg, var(--vp-c-brand-1), #38bdf8);
+  border-color: transparent;
   color: #ffffff !important;
+  box-shadow: 0 6px 18px -4px rgba(37, 134, 200, 0.45);
 }
 
 .dark .nav-pill.primary {
-  color: #0d161e !important;
+  color: #09131c !important;
   font-weight: 600;
 }
 
 .nav-pill.primary:hover {
-  background: var(--vp-c-brand-2);
-  border-color: var(--vp-c-brand-2);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px -4px rgba(56, 189, 248, 0.55);
 }
 
 /* Article Header Metadata Bar */
@@ -316,9 +1118,10 @@ html.dark body {
 .fan-article-tag-link:hover {
   border-color: var(--fan-card-hover-border);
   background: var(--vp-c-brand-soft);
+  transform: translateY(-1px);
 }
 
-/* Post Cards (Writing Index & Homepage Recent Posts) */
+/* Post Cards */
 .fan-post-list-wrap {
   margin: 1.1rem 0;
 }
@@ -356,25 +1159,18 @@ html.dark body {
 .fan-post-cards {
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.95rem;
 }
 
 .fan-post-card {
   display: block;
-  padding: 1.15rem 1.35rem;
-  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  border-radius: 16px;
   border: 1px solid var(--fan-card-border);
   background: var(--fan-card-bg);
   box-shadow: var(--fan-card-shadow);
   text-decoration: none !important;
   color: inherit !important;
-  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-}
-
-.fan-post-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--fan-card-hover-border);
-  background: var(--fan-card-hover-bg);
 }
 
 .fan-post-card-meta {
@@ -422,6 +1218,7 @@ html.dark body {
   color: var(--vp-c-text-1);
   border: none !important;
   padding: 0 !important;
+  transition: color 0.18s ease;
 }
 
 .fan-post-card:hover .fan-post-card-title {
@@ -471,8 +1268,8 @@ html.dark body {
 }
 
 .research-card {
-  padding: 1.2rem 1.35rem;
-  border-radius: 14px;
+  padding: 1.25rem 1.38rem;
+  border-radius: 16px;
   border: 1px solid var(--fan-card-border);
   background: var(--fan-card-bg);
   box-shadow: var(--fan-card-shadow);
@@ -482,13 +1279,6 @@ html.dark body {
   display: block;
   text-decoration: none !important;
   color: inherit !important;
-  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-}
-
-.research-card-link:hover {
-  transform: translateY(-2px);
-  border-color: var(--fan-card-hover-border);
-  background: var(--fan-card-hover-bg);
 }
 
 .research-tag {
@@ -533,9 +1323,10 @@ html.dark body {
 .fan-col {
   min-width: 0;
   padding: 0.95rem 1.05rem;
-  border-radius: 12px;
+  border-radius: 14px;
   border: 1px solid var(--fan-card-border);
   background: var(--fan-card-bg);
+  box-shadow: var(--fan-card-shadow);
 }
 
 .fan-col table {
@@ -584,14 +1375,17 @@ html.dark body {
   display: flex;
   align-items: baseline;
   gap: 0.9rem;
-  padding: 0.62rem 0.85rem;
+  padding: 0.65rem 0.9rem;
   margin: 0.25rem 0 !important;
-  border-radius: 10px;
-  transition: background-color 0.15s ease;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .fan-archive-item:hover {
   background: var(--fan-card-bg);
+  border-color: var(--fan-card-border);
+  transform: translateX(4px);
 }
 
 .fan-archive-date {
@@ -637,11 +1431,12 @@ html.dark body {
   background: var(--fan-card-bg);
   color: var(--vp-c-text-1);
   cursor: pointer;
-  transition: all 0.16s ease;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .fan-tag-pill:hover {
   border-color: var(--fan-card-hover-border);
+  transform: translateY(-1px);
 }
 
 .fan-tag-pill.active {
@@ -669,7 +1464,7 @@ html.dark body {
 .fan-music-card {
   margin: 1.15rem 0;
   padding: 0.9rem 1.05rem 0.65rem;
-  border-radius: 14px;
+  border-radius: 16px;
   border: 1px solid var(--fan-card-border);
   background: var(--fan-card-bg);
   box-shadow: var(--fan-card-shadow);
@@ -725,7 +1520,7 @@ html.dark body {
   border-radius: 8px;
 }
 
-/* Click-to-Zoom Image Lightbox */
+/* Click-to-Zoom & Wheel-Zoomable Image Lightbox */
 .fan-lightbox {
   position: fixed;
   inset: 0;
@@ -735,48 +1530,91 @@ html.dark body {
   align-items: center;
   justify-content: center;
   padding: 2rem;
-  background: rgba(12, 16, 20, 0.86);
-  backdrop-filter: blur(8px);
+  background: rgba(10, 14, 20, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   cursor: zoom-out;
+}
+
+.fan-lightbox-toolbar {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.5rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.55rem 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  cursor: default;
+}
+
+.fan-lightbox-hint {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.82);
+  margin-right: 0.25rem;
+}
+
+.fan-lightbox-btn {
+  padding: 0.2rem 0.68rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.fan-lightbox-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
 }
 
 .fan-lightbox-img {
   max-width: min(92vw, 1280px);
-  max-height: 82vh;
+  max-height: 80vh;
   object-fit: contain;
-  border-radius: 10px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.58);
   cursor: default;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .fan-lightbox-caption {
-  margin-top: 0.85rem;
-  color: rgba(255, 255, 255, 0.82);
+  position: relative;
+  z-index: 2;
+  margin-top: 0.95rem;
+  color: rgba(255, 255, 255, 0.84);
   font-size: 0.9rem;
   text-align: center;
   max-width: 720px;
 }
 
-.fan-lightbox-close {
-  position: absolute;
-  top: 1.25rem;
-  right: 1.5rem;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
-  font-size: 1rem;
-  cursor: pointer;
-}
-
 .fan-fade-enter-active,
 .fan-fade-leave-active {
-  transition: opacity 0.18s ease;
+  transition: opacity 0.2s ease;
 }
 
 .fan-fade-enter-from,
 .fan-fade-leave-to {
   opacity: 0;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .fan-aurora-orb,
+  .fan-mini-cube,
+  .eq-bar,
+  .fan-stage-dot,
+  .fan-page-enter {
+    animation: none !important;
+  }
+  .fan-reveal-init {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

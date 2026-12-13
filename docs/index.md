@@ -11,11 +11,7 @@ import { withBase } from 'vitepress'
 
 ## 欢迎来到我的博客！
 
-<div class="hero-cover-wrap">
-  <img :src="withBase('/images/fan-notes-cover.jpg')" alt="凡的笔记封面" class="hero-cover-img" />
-</div>
-
-> **<mark style="color:blue;">人、机器与生活。</mark>**
+<HeroCover3D />
 
 这里记录研究中的思考，也收集生活里的片段。欢迎随意翻翻，从一篇笔记开始认识我。
 
@@ -36,12 +32,13 @@ import { withBase } from 'vitepress'
 
 ## 凡 · 档案
 
-| 关键词 | 简介 |
-| --- | --- |
-| <mark style="color:blue;">研究</mark> | 3D 重建与后训练（NJU AI NLP 组 · 博 0） |
-| <mark style="color:green;">音乐</mark> | 长号（南大交响乐团首席）与吉他 |
-| <mark style="color:orange;">运动</mark> | 足球 |
-| <mark style="color:purple;">写作</mark> | 研究札记、学习反思与个人随笔 |
+<BentoProfile />
+
+## 空间视界 · 三维点云与声场流形
+
+<ClientOnly>
+  <SpatialStage3D variant="hero" />
+</ClientOnly>
 
 ## 近期文章
 
